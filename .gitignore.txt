@@ -1,0 +1,24 @@
+## Build output
+bin/
+obj/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+
+## Reports
+Reports/
+
+## Screenshots
+Screenshots/
+
+## Logs
+*.log
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Excel temp files
+~$*.xlsx

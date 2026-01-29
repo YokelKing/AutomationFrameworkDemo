@@ -1,0 +1,172 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Reyansh Chauhan\\source\\repos\\AutomationFrameworkDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F15794DF-D075-4D42-B552-5AD13AFF52DC}|AutomationFrameworkDemo\\AutomationFrameworkDemo.csproj|c:\\users\\reyansh chauhan\\source\\repos\\automationframeworkdemo\\automationframeworkdemo\\tests\\uitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15794DF-D075-4D42-B552-5AD13AFF52DC}|AutomationFrameworkDemo\\AutomationFrameworkDemo.csproj|solutionrelative:automationframeworkdemo\\tests\\uitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15794DF-D075-4D42-B552-5AD13AFF52DC}|AutomationFrameworkDemo\\AutomationFrameworkDemo.csproj|c:\\users\\reyansh chauhan\\source\\repos\\automationframeworkdemo\\automationframeworkdemo\\core\\basetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15794DF-D075-4D42-B552-5AD13AFF52DC}|AutomationFrameworkDemo\\AutomationFrameworkDemo.csproj|solutionrelative:automationframeworkdemo\\core\\basetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15794DF-D075-4D42-B552-5AD13AFF52DC}|AutomationFrameworkDemo\\AutomationFrameworkDemo.csproj|c:\\users\\reyansh chauhan\\source\\repos\\automationframeworkdemo\\automationframeworkdemo\\core\\extentreportmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15794DF-D075-4D42-B552-5AD13AFF52DC}|AutomationFrameworkDemo\\AutomationFrameworkDemo.csproj|solutionrelative:automationframeworkdemo\\core\\extentreportmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15794DF-D075-4D42-B552-5AD13AFF52DC}|AutomationFrameworkDemo\\AutomationFrameworkDemo.csproj|c:\\users\\reyansh chauhan\\source\\repos\\automationframeworkdemo\\automationframeworkdemo\\utilities\\excelhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15794DF-D075-4D42-B552-5AD13AFF52DC}|AutomationFrameworkDemo\\AutomationFrameworkDemo.csproj|solutionrelative:automationframeworkdemo\\utilities\\excelhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15794DF-D075-4D42-B552-5AD13AFF52DC}|AutomationFrameworkDemo\\AutomationFrameworkDemo.csproj|c:\\users\\reyansh chauhan\\source\\repos\\automationframeworkdemo\\automationframeworkdemo\\pages\\dashboardpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15794DF-D075-4D42-B552-5AD13AFF52DC}|AutomationFrameworkDemo\\AutomationFrameworkDemo.csproj|solutionrelative:automationframeworkdemo\\pages\\dashboardpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15794DF-D075-4D42-B552-5AD13AFF52DC}|AutomationFrameworkDemo\\AutomationFrameworkDemo.csproj|c:\\users\\reyansh chauhan\\source\\repos\\automationframeworkdemo\\automationframeworkdemo\\utilities\\excellicense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15794DF-D075-4D42-B552-5AD13AFF52DC}|AutomationFrameworkDemo\\AutomationFrameworkDemo.csproj|solutionrelative:automationframeworkdemo\\utilities\\excellicense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15794DF-D075-4D42-B552-5AD13AFF52DC}|AutomationFrameworkDemo\\AutomationFrameworkDemo.csproj|c:\\users\\reyansh chauhan\\source\\repos\\automationframeworkdemo\\automationframeworkdemo\\utilities\\testdataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15794DF-D075-4D42-B552-5AD13AFF52DC}|AutomationFrameworkDemo\\AutomationFrameworkDemo.csproj|solutionrelative:automationframeworkdemo\\utilities\\testdataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15794DF-D075-4D42-B552-5AD13AFF52DC}|AutomationFrameworkDemo\\AutomationFrameworkDemo.csproj|c:\\users\\reyansh chauhan\\source\\repos\\automationframeworkdemo\\automationframeworkdemo\\core\\retryhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15794DF-D075-4D42-B552-5AD13AFF52DC}|AutomationFrameworkDemo\\AutomationFrameworkDemo.csproj|solutionrelative:automationframeworkdemo\\core\\retryhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ExcelLicense.cs",
+              "DocumentMoniker": "C:\\Users\\Reyansh Chauhan\\source\\repos\\AutomationFrameworkDemo\\AutomationFrameworkDemo\\Utilities\\ExcelLicense.cs",
+              "RelativeDocumentMoniker": "AutomationFrameworkDemo\\Utilities\\ExcelLicense.cs",
+              "ToolTip": "C:\\Users\\Reyansh Chauhan\\source\\repos\\AutomationFrameworkDemo\\AutomationFrameworkDemo\\Utilities\\ExcelLicense.cs",
+              "RelativeToolTip": "AutomationFrameworkDemo\\Utilities\\ExcelLicense.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:21:27.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DashboardPage.cs",
+              "DocumentMoniker": "C:\\Users\\Reyansh Chauhan\\source\\repos\\AutomationFrameworkDemo\\AutomationFrameworkDemo\\Pages\\DashboardPage.cs",
+              "RelativeDocumentMoniker": "AutomationFrameworkDemo\\Pages\\DashboardPage.cs",
+              "ToolTip": "C:\\Users\\Reyansh Chauhan\\source\\repos\\AutomationFrameworkDemo\\AutomationFrameworkDemo\\Pages\\DashboardPage.cs",
+              "RelativeToolTip": "AutomationFrameworkDemo\\Pages\\DashboardPage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:15:06.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TestDataProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Reyansh Chauhan\\source\\repos\\AutomationFrameworkDemo\\AutomationFrameworkDemo\\Utilities\\TestDataProvider.cs",
+              "RelativeDocumentMoniker": "AutomationFrameworkDemo\\Utilities\\TestDataProvider.cs",
+              "ToolTip": "C:\\Users\\Reyansh Chauhan\\source\\repos\\AutomationFrameworkDemo\\AutomationFrameworkDemo\\Utilities\\TestDataProvider.cs",
+              "RelativeToolTip": "AutomationFrameworkDemo\\Utilities\\TestDataProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:09:36.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExcelHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Reyansh Chauhan\\source\\repos\\AutomationFrameworkDemo\\AutomationFrameworkDemo\\Utilities\\ExcelHelper.cs",
+              "RelativeDocumentMoniker": "AutomationFrameworkDemo\\Utilities\\ExcelHelper.cs",
+              "ToolTip": "C:\\Users\\Reyansh Chauhan\\source\\repos\\AutomationFrameworkDemo\\AutomationFrameworkDemo\\Utilities\\ExcelHelper.cs",
+              "RelativeToolTip": "AutomationFrameworkDemo\\Utilities\\ExcelHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T10:26:44.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ExtentReportManager.cs",
+              "DocumentMoniker": "C:\\Users\\Reyansh Chauhan\\source\\repos\\AutomationFrameworkDemo\\AutomationFrameworkDemo\\Core\\ExtentReportManager.cs",
+              "RelativeDocumentMoniker": "AutomationFrameworkDemo\\Core\\ExtentReportManager.cs",
+              "ToolTip": "C:\\Users\\Reyansh Chauhan\\source\\repos\\AutomationFrameworkDemo\\AutomationFrameworkDemo\\Core\\ExtentReportManager.cs",
+              "RelativeToolTip": "AutomationFrameworkDemo\\Core\\ExtentReportManager.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T14:17:34.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UITests.cs",
+              "DocumentMoniker": "C:\\Users\\Reyansh Chauhan\\source\\repos\\AutomationFrameworkDemo\\AutomationFrameworkDemo\\Tests\\UITests.cs",
+              "RelativeDocumentMoniker": "AutomationFrameworkDemo\\Tests\\UITests.cs",
+              "ToolTip": "C:\\Users\\Reyansh Chauhan\\source\\repos\\AutomationFrameworkDemo\\AutomationFrameworkDemo\\Tests\\UITests.cs",
+              "RelativeToolTip": "AutomationFrameworkDemo\\Tests\\UITests.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAA2wEwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T07:06:10.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RetryHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Reyansh Chauhan\\source\\repos\\AutomationFrameworkDemo\\AutomationFrameworkDemo\\Core\\RetryHelper.cs",
+              "RelativeDocumentMoniker": "AutomationFrameworkDemo\\Core\\RetryHelper.cs",
+              "ToolTip": "C:\\Users\\Reyansh Chauhan\\source\\repos\\AutomationFrameworkDemo\\AutomationFrameworkDemo\\Core\\RetryHelper.cs",
+              "RelativeToolTip": "AutomationFrameworkDemo\\Core\\RetryHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T07:08:33.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BaseTest.cs",
+              "DocumentMoniker": "C:\\Users\\Reyansh Chauhan\\source\\repos\\AutomationFrameworkDemo\\AutomationFrameworkDemo\\Core\\BaseTest.cs",
+              "RelativeDocumentMoniker": "AutomationFrameworkDemo\\Core\\BaseTest.cs",
+              "ToolTip": "C:\\Users\\Reyansh Chauhan\\source\\repos\\AutomationFrameworkDemo\\AutomationFrameworkDemo\\Core\\BaseTest.cs",
+              "RelativeToolTip": "AutomationFrameworkDemo\\Core\\BaseTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T07:05:11.791Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
